@@ -1,0 +1,11 @@
+Model Information:
+* title:	Police Car
+* source:	https://sketchfab.com/3d-models/police-car-cde61007802347849db5d7e8d1c87f3e
+* author:	Clyster (https://sketchfab.com/Clyster)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Police Car" (https://sketchfab.com/3d-models/police-car-cde61007802347849db5d7e8d1c87f3e) by Clyster (https://sketchfab.com/Clyster) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

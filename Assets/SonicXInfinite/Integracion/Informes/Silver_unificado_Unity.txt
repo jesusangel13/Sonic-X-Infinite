@@ -1,0 +1,1 @@
+Unified source: clips=44; renderers=1; textured material slots=17. Previous remapped clips no longer assigned. Full playback validation pending.

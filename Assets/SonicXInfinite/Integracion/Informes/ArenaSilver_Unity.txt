@@ -1,0 +1,1 @@
+CONFIGURADO: independent scene Assets/SonicXInfinite/Integracion/Scenes/SilverBoss_Sonic.unity; renderers=1234; materials=92. Original jefe unchanged. PENDIENTE: surface classification, LOD/break states, colliders, spawn, checkpoints, rails, goal, Sonic traversal and Play Mode validation. This is not yet a playable adaptation.

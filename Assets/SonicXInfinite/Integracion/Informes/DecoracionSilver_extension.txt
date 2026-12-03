@@ -1,0 +1,5 @@
+Original bsl throw-down object placements adapted as stationary road dressing. Not an exact original scene reconstruction.
+Coordinate mapping candidates=0:3,1:139,2:0,3:28,4:0,5:0,6:1,7:1; chosen=1
+CONFIGURED 2080 at (-1364.56, -15.07, -749.06); road=csc_ground_tk1_road01_Blend_bpndpn.046
+CONFIGURED 2412 at (313.85, -15.17, -618.44); road=csc_ground_tk1_road01_Blend_bpndpn.123
+Vehicles=87; rejected=90; spacing>=12m; spawn clearance>=25m; footprints ray-tested; visibility distance=200m. Manual visual route validation pending.

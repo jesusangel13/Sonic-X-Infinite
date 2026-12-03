@@ -1,0 +1,11 @@
+SUPER SALLY — IMPORTACION UNITY
+Avatar valido=True
+Huesos/Transforms=237
+SkinnedMeshRenderers=11
+Clips=4
+SuperSally_Idle_Vuelo duracion=2,033334s; muestreo 0.5s finito
+SuperSally_Wyvern_Contraataque duracion=10,8s; muestreo 0.5s finito
+SuperSally_Wyvern_Entrada duracion=13,8s; muestreo 0.5s finito
+SuperSally_Wyvern_Respuesta duracion=2,1s; muestreo 0.5s finito
+Prefab visual creado. No sustituye al jugador ni modifica escenas existentes.
+Pruebas de importacion/muestreo en Editor; no Play Mode.

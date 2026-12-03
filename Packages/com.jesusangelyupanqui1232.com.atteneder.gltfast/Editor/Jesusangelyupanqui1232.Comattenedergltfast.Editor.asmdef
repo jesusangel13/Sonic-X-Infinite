@@ -1,0 +1,10 @@
+{
+    "name": "Jesusangelyupanqui1232.Comattenedergltfast.Editor",
+    "references": [
+      "Jesusangelyupanqui1232.Comattenedergltfast"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": []
+}

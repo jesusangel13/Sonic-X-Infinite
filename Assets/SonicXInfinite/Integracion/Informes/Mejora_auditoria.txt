@@ -1,0 +1,382 @@
+Scene=Assets/Source/Scenes/Stages/jefe.unity
+Dirty=False
+Play=True
+ROOT + GameplaySceneContext (16109.64, -110.58, -19516.74)
+ROOT - Volumes (0.00, 0.00, 0.00)
+ROOT - Geometry (0.00, 0.00, 0.00)
+ROOT - Lighting (0.00, 0.00, 0.00)
+ROOT StaticLightingSky (0.00, 0.00, 0.00)
+ROOT ProbeVolumePerSceneData (0.00, 0.00, 0.00)
+ROOT Silver Battle (-2.80, 2.39, 1.44)
+ROOT Silver Track Dressing (0.00, 0.00, 0.00)
+ROOT Silver Intro Shot Rig (15.09, 2.09, -0.54)
+ROOT Silver Crisis Atmosphere (0.00, 0.00, 0.00)
+ROOT Silver Route Rings (0.00, 0.00, 0.00)
+ROOT Silver Crisis Ambient VFX (0.00, 0.00, 0.00)
+ROOT GameCamera(Clone) (17.39, 1.59, -0.80)
+ROOT + Sonic(Clone) (15.09, 0.99, -0.54)
+ROOT HUD(Clone) (460.50, 210.00, 0.00)
+ROOT PointMarkerLoader(Clone) (460.50, 210.00, 0.00)
+ROOT PauseCanvas(Clone) (460.50, 210.00, 0.00)
+ROOT UIMGUI(Clone) (0.00, 0.00, 0.00)
+ROOT DebugCamera(Clone) (0.00, 0.00, 0.00)
+ROOT Telekinetic impact warning (15.09, 0.02, -0.54)
+ROOT Telekinetic original prop (25.45, 3.17, -0.14)
+ROOT Telekinetic original prop (9.06, 4.60, 0.13)
+ROOT Telekinetic original prop (-4.40, 6.01, 5.14)
+OBJECT SpawnPoint pos=(15.09, -6279.92, -0.54) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.CharacterSpawn,SurgeEngine.Source.Code.Gameplay.CommonObjects.CharacterModelRenderer,UnityEngine.AudioListener,UnityEngine.BoxCollider,UnityEngine.Rigidbody
+OBJECT bsl_nl6_lava pos=(0.00, 0.00, 0.00) components=UnityEngine.Transform
+OBJECT bsl_lava01 pos=(0.00, 0.00, 0.00) components=UnityEngine.Transform,UnityEngine.MeshFilter,UnityEngine.MeshRenderer,SonicXInfinite.Integracion.LavaSurfaceMotion
+OBJECT Ring1_L pos=(-3.00, 3.02, 1.71) components=UnityEngine.Transform
+OBJECT Ring2_L pos=(-3.03, 3.05, 1.70) components=UnityEngine.Transform
+OBJECT Ring3_L pos=(-3.06, 3.08, 1.70) components=UnityEngine.Transform
+OBJECT Ring1_R pos=(-2.73, 2.52, 1.43) components=UnityEngine.Transform
+OBJECT Ring2_R pos=(-2.77, 2.51, 1.43) components=UnityEngine.Transform
+OBJECT Ring3_R pos=(-2.81, 2.53, 1.43) components=UnityEngine.Transform
+OBJECT Ring pos=(41.66, 3.14, -35.43) components=UnityEngine.Transform,UnityEngine.MeshFilter,UnityEngine.MeshRenderer
+OBJECT Silver Route Rings pos=(0.00, 0.00, 0.00) components=UnityEngine.Transform
+OBJECT SilverRouteRing_000 pos=(9.13, 0.82, 0.12) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_001 pos=(6.44, 0.82, 0.42) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_002 pos=(3.76, 0.82, 0.71) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_003 pos=(1.08, 0.82, 1.01) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_004 pos=(-1.61, 0.82, 1.31) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_005 pos=(-4.29, 0.82, 1.61) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_006 pos=(-246.67, 0.82, -4.23) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_007 pos=(-243.97, 0.82, -4.23) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_008 pos=(-241.27, 0.82, -4.23) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_009 pos=(-238.57, 0.82, -4.23) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_010 pos=(-235.87, 0.82, -4.23) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_011 pos=(-233.17, 0.82, -4.23) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_012 pos=(-403.98, 0.82, -1.26) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_013 pos=(-403.98, 0.82, 1.44) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_014 pos=(-403.98, 0.82, 4.14) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_015 pos=(-403.98, 0.82, 6.84) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_016 pos=(-490.33, 0.82, -3.45) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_017 pos=(-487.71, 0.82, -2.80) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_018 pos=(-485.09, 0.82, -2.14) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_019 pos=(-482.47, 0.82, -1.49) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_020 pos=(-479.85, 0.82, -0.84) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_021 pos=(-477.23, 0.82, -0.19) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_022 pos=(-473.01, 0.82, -1.60) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_023 pos=(-473.01, 0.82, 1.10) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_024 pos=(-473.01, 0.82, 3.80) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_025 pos=(-473.01, 0.82, 6.50) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_026 pos=(-616.49, 0.82, 5.13) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_027 pos=(-614.45, 0.82, 6.90) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_028 pos=(-691.51, 0.82, -8.49) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_029 pos=(-688.96, 0.82, -7.60) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_030 pos=(-686.42, 0.82, -6.70) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_031 pos=(-683.87, 0.82, -5.81) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_032 pos=(-681.32, 0.82, -4.92) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_033 pos=(-678.77, 0.82, -4.02) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_034 pos=(-780.31, 0.82, -0.34) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_035 pos=(-780.31, 0.82, 2.36) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_036 pos=(-780.31, 0.82, 5.06) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_037 pos=(-780.31, 0.82, 7.76) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_038 pos=(-1213.49, -13.59, -44.36) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_039 pos=(-1213.49, -13.55, -41.66) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_040 pos=(-1213.49, -13.51, -38.97) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_041 pos=(-1213.49, -13.46, -36.27) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_042 pos=(-1234.73, -14.32, -77.36) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_043 pos=(-1234.73, -14.27, -74.66) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_044 pos=(-1234.73, -14.20, -71.96) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_045 pos=(-1234.73, -14.14, -69.26) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_046 pos=(-1234.73, -14.08, -66.56) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_047 pos=(-1234.73, -14.03, -63.86) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_048 pos=(-1309.64, -15.31, -180.17) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_049 pos=(-1310.52, -15.31, -182.72) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_050 pos=(-1311.40, -15.31, -185.27) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_051 pos=(-1312.28, -15.31, -187.83) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_052 pos=(-1313.16, -15.31, -190.38) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_053 pos=(-1314.04, -15.31, -192.93) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_054 pos=(-1305.83, -15.31, -205.12) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_055 pos=(-1305.83, -15.31, -202.42) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_056 pos=(-1305.83, -15.31, -199.72) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_057 pos=(-1305.83, -15.31, -197.02) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_058 pos=(-1344.87, -15.31, -327.41) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_059 pos=(-1344.87, -15.31, -324.71) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_060 pos=(-1344.87, -15.31, -322.01) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_061 pos=(-1344.87, -15.31, -319.31) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_062 pos=(-1344.87, -15.31, -316.61) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_063 pos=(-1344.87, -15.31, -313.91) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_064 pos=(-1362.04, -15.31, -340.22) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_065 pos=(-1362.04, -15.31, -337.52) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_066 pos=(-1362.04, -15.31, -334.82) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_067 pos=(-1362.04, -15.31, -332.12) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_068 pos=(-1362.04, -15.31, -329.42) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_069 pos=(-1362.04, -15.31, -326.72) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_070 pos=(-1372.85, -15.31, -504.65) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_071 pos=(-1372.85, -15.31, -501.95) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_072 pos=(-1372.85, -15.31, -499.25) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_073 pos=(-1376.77, -15.31, -550.30) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_074 pos=(-1374.58, -15.31, -548.72) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_075 pos=(-1380.40, -15.28, -635.35) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_076 pos=(-1380.40, -15.29, -632.66) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_077 pos=(-1380.40, -15.30, -629.96) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_078 pos=(-1380.40, -15.31, -627.26) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_079 pos=(-1380.40, -15.32, -624.56) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_080 pos=(-1380.40, -15.32, -621.86) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_081 pos=(-1362.86, -15.17, -718.07) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_082 pos=(-1360.39, -15.17, -717.00) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_083 pos=(-1357.91, -15.17, -715.93) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_084 pos=(-1330.24, -15.17, -837.48) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_085 pos=(-1330.24, -15.17, -834.78) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_086 pos=(-1330.24, -15.17, -832.08) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_087 pos=(-1330.24, -15.17, -829.38) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_088 pos=(-1330.24, -15.17, -826.68) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_089 pos=(-1330.24, -15.17, -823.98) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_090 pos=(-1301.91, -15.17, -905.60) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_091 pos=(-1301.91, -15.17, -902.90) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_092 pos=(-1301.91, -15.17, -900.20) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_093 pos=(-1301.91, -15.17, -897.50) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_094 pos=(-1301.91, -15.17, -894.80) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_095 pos=(-1301.91, -15.17, -892.10) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_096 pos=(-1269.79, -15.17, -979.78) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_097 pos=(-1272.21, -15.17, -978.58) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_098 pos=(-1274.63, -15.17, -977.39) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_099 pos=(-1244.12, -15.17, -1007.81) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_100 pos=(-1246.56, -15.17, -1006.65) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_101 pos=(-1249.00, -15.17, -1005.49) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_102 pos=(-1251.43, -15.17, -1004.33) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_103 pos=(-1253.87, -15.17, -1003.17) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_104 pos=(-1256.31, -15.17, -1002.01) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_105 pos=(-945.58, 0.84, -1091.18) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_106 pos=(-945.58, 0.84, -1088.48) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_107 pos=(-945.58, 0.84, -1085.78) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_108 pos=(-945.59, 0.89, -1083.04) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_109 pos=(-971.79, 0.83, -1084.13) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_110 pos=(-921.49, 0.83, -1091.61) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_111 pos=(-921.49, 0.83, -1088.91) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_112 pos=(-921.49, 0.83, -1086.21) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_113 pos=(-921.49, 0.83, -1083.51) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_114 pos=(-715.81, 0.79, -1086.93) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_115 pos=(-715.83, 0.85, -1084.23) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_116 pos=(-656.46, 0.85, -1099.88) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_117 pos=(-653.77, 0.85, -1099.63) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_118 pos=(-651.08, 0.85, -1099.38) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_119 pos=(-626.33, 0.85, -1084.03) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_120 pos=(-629.03, 0.85, -1084.13) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_121 pos=(-631.73, 0.85, -1084.24) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_122 pos=(-634.43, 0.85, -1084.34) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_123 pos=(-637.12, 0.85, -1084.45) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_124 pos=(-639.82, 0.85, -1084.55) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_125 pos=(-588.48, 0.86, -1091.10) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_126 pos=(-591.18, 0.86, -1091.13) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_127 pos=(-593.88, 0.86, -1091.15) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_128 pos=(-596.58, 0.86, -1091.17) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_129 pos=(-599.28, 0.86, -1091.20) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_130 pos=(-601.98, 0.86, -1091.22) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_131 pos=(-435.45, 0.87, -1085.38) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_132 pos=(-438.15, 0.87, -1085.39) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_133 pos=(-440.85, 0.87, -1085.41) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_134 pos=(-443.55, 0.87, -1085.42) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_135 pos=(-446.25, 0.87, -1085.44) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_136 pos=(-448.95, 0.87, -1085.45) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_137 pos=(-23.17, 0.83, -1085.26) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_138 pos=(-23.17, 0.83, -1082.56) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_139 pos=(167.16, -14.93, -1016.02) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_140 pos=(167.16, -14.98, -1013.32) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_141 pos=(266.55, -15.17, -856.39) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_142 pos=(266.55, -15.17, -853.69) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_143 pos=(266.55, -15.17, -850.99) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_144 pos=(266.55, -15.17, -848.29) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_145 pos=(266.55, -15.17, -845.59) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_146 pos=(266.55, -15.17, -842.89) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_147 pos=(272.26, -15.17, -841.16) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_148 pos=(272.26, -15.17, -838.46) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_149 pos=(272.26, -15.17, -835.76) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_150 pos=(272.26, -15.17, -833.06) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_151 pos=(272.26, -15.17, -830.36) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_152 pos=(279.39, -15.17, -767.88) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_153 pos=(278.23, -15.17, -770.32) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_154 pos=(290.72, -15.17, -741.02) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_155 pos=(290.72, -15.17, -738.32) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_156 pos=(290.72, -15.17, -735.62) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_157 pos=(290.72, -15.17, -732.92) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_158 pos=(290.72, -15.10, -730.21) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_159 pos=(290.76, -15.10, -727.52) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_160 pos=(308.14, -15.17, -689.92) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_161 pos=(308.20, -15.17, -687.22) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_162 pos=(308.27, -15.17, -684.52) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_163 pos=(308.34, -15.17, -681.82) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_164 pos=(308.41, -15.17, -679.13) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_165 pos=(308.48, -15.17, -676.43) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_166 pos=(310.19, -15.17, -644.72) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_167 pos=(307.70, -15.17, -645.77) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_168 pos=(305.21, -15.17, -646.82) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_169 pos=(302.73, -15.17, -647.87) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_170 pos=(324.14, -15.17, -543.92) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_171 pos=(307.59, -15.17, -386.87) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_172 pos=(307.59, -15.17, -384.17) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_173 pos=(307.59, -15.17, -381.47) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_174 pos=(307.59, -15.17, -378.77) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_175 pos=(307.59, -15.17, -376.07) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_176 pos=(307.59, -15.17, -373.37) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_177 pos=(290.14, -15.17, -340.23) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_178 pos=(290.14, -15.17, -337.53) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_179 pos=(290.14, -15.17, -334.83) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_180 pos=(290.14, -15.17, -332.13) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_181 pos=(290.14, -15.17, -329.43) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_182 pos=(290.14, -15.17, -326.73) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_183 pos=(280.41, -15.17, -283.63) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_184 pos=(280.41, -15.17, -280.93) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_185 pos=(280.41, -15.17, -278.23) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_186 pos=(280.41, -15.17, -275.53) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_187 pos=(280.41, -15.17, -272.83) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_188 pos=(280.41, -15.17, -270.13) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_189 pos=(237.68, -15.14, -195.21) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_190 pos=(237.68, -15.14, -197.91) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_191 pos=(237.68, -15.14, -200.61) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_192 pos=(237.68, -15.14, -203.31) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_193 pos=(237.68, -15.14, -206.01) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_194 pos=(237.68, -15.14, -208.71) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_195 pos=(252.44, -15.14, -219.19) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_196 pos=(252.44, -15.14, -221.89) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_197 pos=(252.44, -15.14, -224.59) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_198 pos=(252.44, -15.15, -227.29) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_199 pos=(252.44, -15.15, -229.99) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_200 pos=(252.44, -15.15, -232.69) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_201 pos=(190.78, -15.15, -99.02) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_202 pos=(190.78, -15.17, -96.32) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_203 pos=(190.78, -15.17, -93.63) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_204 pos=(190.78, -15.18, -90.93) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_205 pos=(190.78, -15.18, -88.23) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_206 pos=(190.78, -15.18, -85.53) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_207 pos=(185.10, -15.18, -92.13) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_208 pos=(187.75, -15.18, -91.64) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_209 pos=(193.06, -15.17, -90.65) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_210 pos=(130.48, -14.88, -36.00) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_211 pos=(127.80, -14.75, -36.30) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_212 pos=(125.11, -14.62, -36.59) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_213 pos=(122.45, -14.46, -36.90) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_214 pos=(-648.99, 0.82, -0.63) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_215 pos=(-647.72, 0.82, 1.75) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_216 pos=(-646.45, 0.82, 4.13) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_217 pos=(-645.18, 0.82, 6.52) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_218 pos=(-726.83, 0.82, -1.80) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_219 pos=(-724.64, 0.82, -3.39) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_220 pos=(-722.46, 0.82, -4.97) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_221 pos=(-720.27, 0.82, -6.56) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_222 pos=(-718.09, 0.82, -8.15) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_223 pos=(-715.90, 0.82, -9.73) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_224 pos=(-827.34, 0.83, -2.32) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_225 pos=(-825.86, 0.83, -4.58) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_226 pos=(-824.37, 0.83, -6.83) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_227 pos=(-822.89, 0.83, -9.09) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_228 pos=(-1066.44, 0.83, 0.55) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_229 pos=(-1066.44, 0.83, 3.25) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_230 pos=(-1066.44, 0.83, 5.95) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_231 pos=(-983.35, 0.83, 1.08) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_232 pos=(-985.35, 0.83, 2.89) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_233 pos=(-987.36, 0.83, 4.71) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_234 pos=(-989.36, 0.83, 6.52) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_235 pos=(-1017.59, 0.83, -6.87) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_236 pos=(-1015.00, 0.83, -7.63) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_237 pos=(-1012.41, 0.83, -8.39) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_238 pos=(-1009.82, 0.83, -9.15) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_239 pos=(-1007.23, 0.83, -9.91) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_240 pos=(-1102.69, 0.80, -8.39) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_241 pos=(-544.92, 0.86, -1084.31) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_242 pos=(-547.62, 0.86, -1084.34) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_243 pos=(-558.41, 0.86, -1084.43) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_244 pos=(-527.90, 0.86, -1083.93) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_245 pos=(-530.60, 0.86, -1083.96) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_246 pos=(-533.30, 0.86, -1083.98) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_247 pos=(-536.00, 0.86, -1084.00) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_248 pos=(-538.70, 0.86, -1084.03) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_249 pos=(-541.39, 0.86, -1084.05) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_250 pos=(-504.98, 0.86, -1089.05) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_251 pos=(-507.60, 0.86, -1089.72) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_252 pos=(-510.21, 0.86, -1090.39) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_253 pos=(-512.83, 0.86, -1091.06) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_254 pos=(-515.45, 0.86, -1091.73) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_255 pos=(-518.06, 0.86, -1092.40) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_256 pos=(-415.07, 0.87, -1084.97) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_257 pos=(-417.77, 0.87, -1084.98) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_258 pos=(-420.47, 0.87, -1085.00) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_259 pos=(-423.17, 0.87, -1085.01) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_260 pos=(-425.87, 0.87, -1085.03) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_261 pos=(-428.57, 0.87, -1085.04) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_262 pos=(-402.30, 0.87, -1084.69) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_263 pos=(-405.00, 0.87, -1084.70) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_264 pos=(-407.70, 0.87, -1084.72) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_265 pos=(-410.40, 0.87, -1084.73) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_266 pos=(-413.10, 0.87, -1084.75) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_267 pos=(320.12, -15.17, -624.71) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_268 pos=(320.12, -15.17, -622.01) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_269 pos=(320.12, -15.17, -619.31) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_270 pos=(320.12, -15.17, -616.61) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_271 pos=(320.12, -15.17, -613.91) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_272 pos=(320.12, -15.17, -611.21) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_273 pos=(-35.91, 0.82, 6.86) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_274 pos=(-38.61, 0.82, 6.86) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_275 pos=(-41.31, 0.82, 6.86) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_276 pos=(-44.01, 0.82, 6.86) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_277 pos=(-46.71, 0.82, 6.86) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_278 pos=(-49.41, 0.82, 6.86) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_279 pos=(-75.91, 0.82, -0.74) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_280 pos=(-78.61, 0.82, -0.74) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_281 pos=(-81.31, 0.82, -0.74) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_282 pos=(-84.01, 0.82, -0.74) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_283 pos=(-86.71, 0.82, -0.74) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_284 pos=(-89.41, 0.82, -0.74) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_285 pos=(-115.91, 0.82, 6.86) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_286 pos=(-118.61, 0.82, 6.86) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_287 pos=(-121.31, 0.82, 6.86) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_288 pos=(-124.01, 0.82, 6.86) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_289 pos=(-126.71, 0.82, 6.86) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_290 pos=(-129.41, 0.82, 6.86) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_291 pos=(-155.91, 0.82, -0.74) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_292 pos=(-158.61, 0.82, -0.74) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_293 pos=(-161.31, 0.82, -0.74) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_294 pos=(-164.01, 0.82, -0.74) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_295 pos=(-166.71, 0.82, -0.74) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_296 pos=(-169.41, 0.82, -0.74) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_297 pos=(-195.91, 0.82, 6.86) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_298 pos=(-198.59, 0.67, 6.74) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_299 pos=(-201.29, 0.73, 6.74) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_300 pos=(-203.99, 0.79, 6.74) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_301 pos=(-206.71, 0.85, 6.88) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_302 pos=(-209.41, 0.88, 6.90) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_303 pos=(-1365.57, -15.17, -742.14) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_304 pos=(-1367.28, -15.17, -740.05) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_305 pos=(-1368.99, -15.17, -737.96) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_306 pos=(310.31, -15.17, -612.40) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT SilverRouteRing_307 pos=(307.94, -15.17, -611.11) components=UnityEngine.Transform,SurgeEngine.Source.Code.Gameplay.CommonObjects.Collectables.Ring,UnityEngine.SphereCollider,UnityEngine.LODGroup
+OBJECT Ring1_L pos=(14.92, 0.27, -0.64) components=UnityEngine.Transform
+OBJECT Ring2_L pos=(14.92, 0.24, -0.63) components=UnityEngine.Transform
+OBJECT Ring3_L pos=(14.94, 0.21, -0.62) components=UnityEngine.Transform
+OBJECT Ring1_R pos=(15.04, 0.27, -0.26) components=UnityEngine.Transform
+OBJECT Ring2_R pos=(15.02, 0.25, -0.26) components=UnityEngine.Transform
+OBJECT Ring3_R pos=(15.00, 0.22, -0.27) components=UnityEngine.Transform
+OBJECT Ring pos=(29.17, 14.58, 0.00) components=UnityEngine.RectTransform,UnityEngine.CanvasRenderer,UnityEngine.UI.Image,UnityEngine.Animator,Zenject.ZenjectStateMachineBehaviourAutoInjecter
+OBJECT RingBumpEffect pos=(29.17, 31.11, 0.00) components=UnityEngine.RectTransform,UnityEngine.CanvasRenderer,UnityEngine.UI.Image,UnityEngine.CanvasGroup,UnityEngine.Animator,Zenject.ZenjectStateMachineBehaviourAutoInjecter
+OBJECT RingCounter pos=(23.33, 23.33, 0.00) components=UnityEngine.RectTransform,UnityEngine.CanvasRenderer,UnityEngine.UI.Image
+BOSS Silver Battle pos=(-2.80, 2.39, 1.44) actions=chr_Silver_HD|sv_collision,chr_Silver_HD|sv_idle00,chr_Silver_HD|sv_idle01,chr_Silver_HD|sv_idle_loop,chr_Silver_HD|sv_talk_angry,chr_Silver_HD|sv_talk_boast,chr_Silver_HD|sv_talk_celebrate,chr_Silver_HD|sv_talk_e,chr_Silver_HD|sv_talk_find,chr_Silver_HD|sv_talk_glad,chr_Silver_HD|sv_talk_loop,chr_Silver_HD|sv_talk_regret,chr_Silver_HD|sv_talk_s,chr_Silver_HD|sv_talk_surprised,chr_Silver_HD|sv_talk_suspect,chr_Silver_HD|sv_talk_think,chr_Silver_HD|sv_beat_e,chr_Silver_HD|sv_beat_loop,chr_Silver_HD|sv_beat_s,chr_Silver_HD|sv_blast_charge_loop,chr_Silver_HD|sv_blast_charge_s,chr_Silver_HD|sv_blast_e,chr_Silver_HD|sv_cutter_charge_loop,chr_Silver_HD|sv_cutter_charge_s,chr_Silver_HD|sv_cutter_e,chr_Silver_HD|sv_damage_clash,chr_Silver_HD|sv_damage_warp,chr_Silver_HD|sv_dead,chr_Silver_HD|sv_meteo_charge_loop,chr_Silver_HD|sv_meteo_charge_s,chr_Silver_HD|sv_meteo_e,chr_Silver_HD|sv_move_b_big_loop,chr_Silver_HD|sv_move_b_warp,chr_Silver_HD|sv_move_l_loop,chr_Silver_HD|sv_move_r_loop,chr_Silver_HD|sv_press,chr_Silver_HD|sv_press_charge_loop,chr_Silver_HD|sv_press_charge_s,chr_Silver_HD|sv_press_e,chr_Silver_HD|sv_press_loop,chr_Silver_HD|sv_smash_charge_loop,chr_Silver_HD|sv_smash_charge_s,chr_Silver_HD|sv_smash_e,chr_Silver_HD|sv_warp_appear
+CAMERA UIMGUI(Clone) active=False pos=(0.00, 0.00, 0.00)
+CAMERA EmptyCamera [PREVIEW] active=True pos=(42.09, 4.39, -32.13)
+CAMERA Silver Intro Camera active=False pos=(20.06, 4.09, -1.09)
+CAMERA GameCamera(Clone) active=True pos=(17.39, 1.59, -0.80)
+CAMERA DebugCamera(Clone) active=False pos=(0.00, 0.00, 0.00)
+RING_PREFAB Assets/Source/Prefabs/HE1/Common/AirSpring.prefab
+RING_PREFAB Assets/Source/Prefabs/HE1/Common/DashRing.prefab
+RING_PREFAB Assets/Source/Prefabs/HE1/Common/Groups/Rings/Ring_1x8.prefab
+RING_PREFAB Assets/Source/Prefabs/HE1/Common/Groups/Rings/Rings_2x8.prefab
+RING_PREFAB Assets/Source/Prefabs/HE1/Common/Groups/Rings/RingSplineCircle.prefab
+RING_PREFAB Assets/Source/Prefabs/HE1/Common/HintRing.prefab
+RING_PREFAB Assets/Source/Prefabs/HE1/Common/RainbowDashRing.prefab
+RING_PREFAB Assets/Source/Prefabs/HE1/Common/Ring.prefab
+RING_PREFAB Assets/Source/Prefabs/HE1/Common/RingHud.prefab
+RING_PREFAB Assets/Source/Prefabs/HE1/Common/Spring.prefab
+RING_PREFAB Assets/Source/Prefabs/HE1/Common/SpringFake.prefab
+RING_PREFAB Assets/Source/Prefabs/HE1/Common/SpringSide.prefab
+RING_PREFAB Assets/Source/Prefabs/HE1/Common/SuperRing.prefab
+RING_PREFAB Assets/Source/Prefabs/HE1/Common/ThornSpring.prefab
+RING_PREFAB Assets/Source/Prefabs/HE1/Common/WideSpring.prefab
+RING_PREFAB Assets/Source/Prefabs/HE1/GoalRing/GoalRing.prefab
+RING_PREFAB Assets/Source/Prefabs/HE1/GoalRing/GoalRingScreen.prefab
+RING_PREFAB Assets/Source/Prefabs/HE1/Particles/Common/RingParticle.prefab
+RING_PREFAB Assets/Source/Prefabs/UI/StageHUD/RingBumpEffect.prefab
+RING_PREFAB Assets/Source/Prefabs/UI/StageHUD/RingLossParticles.prefab
+RING_PREFAB Assets/Source/Resources/RingsGPURenderer.prefab
+RING_PREFAB Packages/com.unity.render-pipelines.core/Runtime/Debugging/Prefabs/Widgets/DebugUIHandlerRenderingLayerField.prefab

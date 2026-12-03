@@ -1,0 +1,6 @@
+PLAY MODE integration test: vulnerability arranged through reflection; TakeDamage uses actual CharacterBase. This is NOT manual homing/traversal validation. No ring/boost writes.
+Hit 1: damage gate and duplicate rejection PASS; HP=2
+Hit 2: damage gate and duplicate rejection PASS; HP=1
+Hit 3: damage gate and duplicate rejection PASS; HP=0
+Defeated reached; goal active=True; projectiles=0
+Reset HP=3; goal inactive=True. Goal collision/results screen and real homing still need interactive validation.

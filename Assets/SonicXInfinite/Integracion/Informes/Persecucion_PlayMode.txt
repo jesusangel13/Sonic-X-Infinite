@@ -1,0 +1,18 @@
+Prepared integration test: no-input autorun, queued Unity W input, actual FBoost state/physics and boost impact. Temporary invulnerability for observation; restored on completion. No ring/time/energy assignments.
+Boundary collider cross-rays=7873/7873; visible renderers=0
+t=0,00; speed=0,00; distance=0,00; run=True; W=0; lead=30,00; boost=False; energy=75,00; breaks=0; testCarBroken=False; y=2,09; state=FStateAir; alive=True
+t=0,53; speed=0,00; distance=0,00; run=True; W=0; lead=30,00; boost=False; energy=75,00; breaks=0; testCarBroken=False; y=2,09; state=FStateAir; alive=True
+t=1,04; speed=0,00; distance=0,00; run=True; W=0; lead=30,00; boost=False; energy=75,00; breaks=0; testCarBroken=False; y=2,09; state=FStateAir; alive=True
+t=1,54; speed=0,00; distance=0,00; run=True; W=0; lead=30,00; boost=False; energy=75,00; breaks=0; testCarBroken=False; y=2,09; state=FStateAir; alive=True
+t=2,05; speed=0,00; distance=0,00; run=True; W=0; lead=30,00; boost=False; energy=75,00; breaks=0; testCarBroken=False; y=2,09; state=FStateAir; alive=True
+t=2,55; speed=0,00; distance=0,00; run=True; W=0; lead=30,00; boost=False; energy=75,00; breaks=0; testCarBroken=False; y=2,09; state=FStateAir; alive=True
+t=3,05; speed=0,00; distance=0,00; run=True; W=0; lead=30,00; boost=False; energy=75,00; breaks=0; testCarBroken=False; y=2,09; state=FStateAir; alive=True
+t=3,56; speed=0,00; distance=0,00; run=True; W=0; lead=30,00; boost=False; energy=75,00; breaks=0; testCarBroken=False; y=2,09; state=FStateAir; alive=True
+t=4,06; speed=0,00; distance=0,00; run=True; W=0; lead=30,00; boost=False; energy=75,00; breaks=0; testCarBroken=False; y=2,09; state=FStateAir; alive=True
+t=4,57; speed=0,00; distance=0,00; run=True; W=0; lead=30,00; boost=False; energy=75,00; breaks=0; testCarBroken=False; y=2,09; state=FStateAir; alive=True
+t=5,07; speed=0,00; distance=0,00; run=True; W=0; lead=30,00; boost=False; energy=75,00; breaks=0; testCarBroken=False; y=2,09; state=FStateAir; alive=True
+t=5,58; speed=0,00; distance=0,00; run=True; W=0; lead=30,00; boost=False; energy=75,00; breaks=0; testCarBroken=False; y=2,09; state=FStateAir; alive=True
+t=6,08; speed=0,00; distance=0,00; run=True; W=0; lead=30,00; boost=False; energy=75,00; breaks=0; testCarBroken=False; y=2,09; state=FStateAir; alive=True
+t=6,58; speed=0,00; distance=0,00; run=True; W=0; lead=30,00; boost=False; energy=75,00; breaks=0; testCarBroken=False; y=2,09; state=FStateAir; alive=True
+t=7,08; speed=0,00; distance=0,00; run=True; W=0; lead=29,20; boost=True; energy=74,56; breaks=0; testCarBroken=False; y=2,09; state=FStateAir; alive=True
+t=7,59; speed=0,00; distance=0,00; run=True; W=0; lead=29,96; boost=False; energy=73,27; breaks=0; testCarBroken=False; y=2,09; state=FStateAir; alive=True

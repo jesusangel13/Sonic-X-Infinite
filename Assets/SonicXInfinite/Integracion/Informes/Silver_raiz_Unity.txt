@@ -1,0 +1,1 @@
+Generic root-motion source=chr_Silver_HD/Reference; animator applyRootMotion remains false. Original Blender source unchanged. Playback verification pending.

@@ -1,0 +1,1 @@
+User Blender export: Silver_Intro_Blender; seconds=16; size=960x540; music retains original single SilverBattleMusic source. Original video audio enabled at volume 1 with 6dB gain and limiter; 16:9 fitted inside viewport with black margins. Original Timeline retained only as error fallback.

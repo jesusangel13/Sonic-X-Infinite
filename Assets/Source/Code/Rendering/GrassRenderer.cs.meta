@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: d2f9c7931e6d4b1f9a2c24361a3cbe45
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - grassMesh: {fileID: -462981019419857548, guid: 65a8ad92f44be884a874dd86eb99d500, type: 3}
+  - grassMaterial: {fileID: 2100000, guid: 9cbe3adb96f545d40bbe0e46ba2e139a, type: 2}
+  - cullingShader: {fileID: 7200000, guid: b5e9e5b7eb9046d6866e6cbd4083d275, type: 3}
+  - debugCamera: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

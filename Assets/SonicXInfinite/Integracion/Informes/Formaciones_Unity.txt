@@ -1,0 +1,5 @@
+Independent rigs; five baked mesh samples per action. Not a complete fidelity or gameplay certification.
+bsl_nl6_obj_presscars_00; clips=1; durationSeconds=2,1667; importedFrameRate=30; sourceWorkFPS=25; finite=True; maxMeshLocalBounds=62,9728; materialSlots=14; prefabScale=.15. Native frame rate not inferred.
+Bsl_obj_meteo_signs; clips=1; durationSeconds=2,9667; importedFrameRate=30; sourceWorkFPS=25; finite=True; maxMeshLocalBounds=72,2441; materialSlots=16; prefabScale=.15. Native frame rate not inferred.
+Bsl_obj_meteorsmash; clips=1; durationSeconds=3,0000; importedFrameRate=30; sourceWorkFPS=25; finite=True; maxMeshLocalBounds=98,8510; materialSlots=28; prefabScale=.15. Native frame rate not inferred.
+Large original formation assigned to last-hit phase. Runtime visual/collision test pending.

@@ -1,0 +1,14 @@
+{
+    "name": "Jesusangelyupanqui1232.Comattenedergltfast.Editor.Tests",
+    "references": [
+        "Jesusangelyupanqui1232.Comattenedergltfast.Editor",
+        "Jesusangelyupanqui1232.Comattenedergltfast"
+    ],
+    "optionalUnityReferences": [
+        "TestAssemblies"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": []
+}

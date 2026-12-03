@@ -1,0 +1,1 @@
+Efectos sintetizados originales para esta recreacion. No son sonidos extraidos del juego ni del video. Generacion determinista, mono PCM 44.1 kHz, amplitud limitada. Loop de suspension con fundido por fuente.

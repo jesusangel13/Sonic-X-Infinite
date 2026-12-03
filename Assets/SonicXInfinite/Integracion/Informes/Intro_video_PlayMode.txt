@@ -1,0 +1,14 @@
+Actual video playback and music continuity test. No combat hits arranged.
+elapsed=0,00; state=Introduction; intro=True; complete=0; ready=False; visible=False; frame=-1; videoTime=0,00; music=False; starts=0; musicTime=0,00; input=False; aspect=1,7778; videoAudio=False; videoVolume=1
+elapsed=2,00; state=Introduction; intro=True; complete=0; ready=True; visible=True; frame=58; videoTime=1,93; music=True; starts=1; musicTime=1,96; input=False; aspect=1,7778; videoAudio=True; videoVolume=1
+elapsed=4,01; state=Introduction; intro=True; complete=0; ready=True; visible=True; frame=118; videoTime=3,93; music=True; starts=1; musicTime=3,97; input=False; aspect=1,7778; videoAudio=True; videoVolume=1
+elapsed=6,01; state=Introduction; intro=True; complete=0; ready=True; visible=True; frame=178; videoTime=5,93; music=True; starts=1; musicTime=5,97; input=False; aspect=1,7778; videoAudio=True; videoVolume=1
+elapsed=8,01; state=Introduction; intro=True; complete=0; ready=True; visible=True; frame=238; videoTime=7,93; music=True; starts=1; musicTime=7,98; input=False; aspect=1,7778; videoAudio=True; videoVolume=1
+elapsed=10,02; state=Introduction; intro=True; complete=0; ready=True; visible=True; frame=299; videoTime=9,97; music=True; starts=1; musicTime=9,98; input=False; aspect=1,7778; videoAudio=True; videoVolume=1
+elapsed=12,02; state=Introduction; intro=True; complete=0; ready=True; visible=True; frame=359; videoTime=11,97; music=True; starts=1; musicTime=11,97; input=False; aspect=1,7778; videoAudio=True; videoVolume=1
+elapsed=14,02; state=Introduction; intro=True; complete=0; ready=True; visible=True; frame=419; videoTime=13,97; music=True; starts=1; musicTime=13,97; input=False; aspect=1,7778; videoAudio=True; videoVolume=1
+elapsed=16,02; state=Introduction; intro=False; complete=1; ready=False; visible=False; frame=-1; videoTime=0,00; music=True; starts=1; musicTime=15,98; input=True; aspect=0,0000; videoAudio=; videoVolume=
+elapsed=18,02; state=Pursuit; intro=False; complete=1; ready=False; visible=False; frame=-1; videoTime=0,00; music=True; starts=1; musicTime=17,96; input=True; aspect=0,0000; videoAudio=; videoVolume=
+elapsed=20,03; state=Pursuit; intro=False; complete=1; ready=False; visible=False; frame=-1; videoTime=0,00; music=True; starts=1; musicTime=19,99; input=True; aspect=0,0000; videoAudio=; videoVolume=
+elapsed=22,03; state=Pursuit; intro=False; complete=1; ready=False; visible=False; frame=-1; videoTime=0,00; music=True; starts=1; musicTime=21,99; input=True; aspect=0,0000; videoAudio=; videoVolume=
+elapsed=24,04; state=Pursuit; intro=False; complete=1; ready=False; visible=False; frame=-1; videoTime=0,00; music=True; starts=1; musicTime=23,98; input=True; aspect=0,0000; videoAudio=; videoVolume=

@@ -1,0 +1,11 @@
+Model Information:
+* title:	Sonic Forces - Egg Fleet
+* source:	https://sketchfab.com/3d-models/sonic-forces-egg-fleet-f9499a51e6d34b5cb27f80e436402700
+* author:	WinterElvy (https://sketchfab.com/WinterElvy)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Sonic Forces - Egg Fleet" (https://sketchfab.com/3d-models/sonic-forces-egg-fleet-f9499a51e6d34b5cb27f80e436402700) by WinterElvy (https://sketchfab.com/WinterElvy) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

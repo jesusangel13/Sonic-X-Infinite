@@ -1,0 +1,97 @@
+Aligned own rigid prefab bsl_nl6_obj_presscars_07
+Aligned own rigid prefab bsl_nl6_obj_presscars_08
+Aligned own rigid prefab bsl_nl6_obj_presscars_09
+Aligned own rigid prefab bsl_nl6_obj_presscars_10
+Aligned own rigid prefab bsl_nl6_obj_presscars_11
+Aligned own rigid prefab bsl_nl6_obj_presscars_12
+Aligned own rigid prefab bsl_nl6_obj_presscars_13
+Aligned own rigid prefab bsl_nl6_obj_presscars_14
+Aligned own rigid prefab bsl_nl6_obj_presscars_15
+bsl vehicle 2016 dimensions=(1.86, 1.40, 4.50) source=bsl_nl6_obj_presscars_07
+bsl vehicle 2020 dimensions=(2.04, 1.62, 4.77) source=bsl_nl6_obj_presscars_08
+bsl vehicle 2021 dimensions=(1.85, 1.39, 4.51) source=bsl_nl6_obj_presscars_09
+bsl vehicle 2025 dimensions=(1.63, 1.48, 4.44) source=bsl_nl6_obj_presscars_10
+bsl vehicle 2027 dimensions=(1.76, 1.44, 4.42) source=bsl_nl6_obj_presscars_11
+bsl vehicle 2029 dimensions=(1.92, 1.55, 4.50) source=bsl_nl6_obj_presscars_12
+bsl vehicle 2030 dimensions=(2.07, 1.59, 4.91) source=bsl_nl6_obj_presscars_13
+bsl vehicle 2032 dimensions=(1.68, 1.81, 4.50) source=bsl_nl6_obj_presscars_14
+bsl vehicle 2033 dimensions=(1.41, 0.57, 4.53) source=bsl_nl6_obj_presscars_15
+bsl vehicle 2036 dimensions=(1.86, 1.40, 4.50) source=bsl_nl6_obj_presscars_07
+bsl vehicle 2039 dimensions=(2.04, 1.62, 4.77) source=bsl_nl6_obj_presscars_08
+bsl vehicle 2042 dimensions=(1.85, 1.39, 4.51) source=bsl_nl6_obj_presscars_09
+bsl vehicle 2050 dimensions=(1.63, 1.48, 4.44) source=bsl_nl6_obj_presscars_10
+bsl vehicle 2051 dimensions=(1.76, 1.44, 4.42) source=bsl_nl6_obj_presscars_11
+bsl vehicle 2054 dimensions=(1.92, 1.55, 4.50) source=bsl_nl6_obj_presscars_12
+bsl vehicle 2055 dimensions=(2.07, 1.59, 4.91) source=bsl_nl6_obj_presscars_13
+bsl vehicle 2062 dimensions=(1.68, 1.81, 4.50) source=bsl_nl6_obj_presscars_14
+bsl vehicle 2064 dimensions=(1.41, 0.57, 4.53) source=bsl_nl6_obj_presscars_15
+bsl vehicle 2065 dimensions=(1.86, 1.40, 4.50) source=bsl_nl6_obj_presscars_07
+bsl vehicle 2069 dimensions=(2.04, 1.62, 4.77) source=bsl_nl6_obj_presscars_08
+bsl vehicle 2071 dimensions=(1.85, 1.39, 4.51) source=bsl_nl6_obj_presscars_09
+bsl vehicle 2073 dimensions=(1.63, 1.48, 4.44) source=bsl_nl6_obj_presscars_10
+bsl vehicle 2074 dimensions=(1.76, 1.44, 4.42) source=bsl_nl6_obj_presscars_11
+bsl vehicle 2079 dimensions=(1.92, 1.55, 4.50) source=bsl_nl6_obj_presscars_12
+bsl vehicle 2081 dimensions=(2.07, 1.59, 4.91) source=bsl_nl6_obj_presscars_13
+bsl vehicle 2083 dimensions=(1.68, 1.81, 4.50) source=bsl_nl6_obj_presscars_14
+bsl vehicle 2088 dimensions=(1.41, 0.57, 4.53) source=bsl_nl6_obj_presscars_15
+bsl vehicle 2090 dimensions=(1.86, 1.40, 4.50) source=bsl_nl6_obj_presscars_07
+bsl vehicle 2092 dimensions=(2.04, 1.62, 4.77) source=bsl_nl6_obj_presscars_08
+bsl vehicle 2094 dimensions=(1.85, 1.39, 4.51) source=bsl_nl6_obj_presscars_09
+bsl vehicle 2097 dimensions=(1.63, 1.48, 4.44) source=bsl_nl6_obj_presscars_10
+bsl vehicle 2101 dimensions=(1.76, 1.44, 4.42) source=bsl_nl6_obj_presscars_11
+bsl vehicle 2112 dimensions=(1.92, 1.55, 4.50) source=bsl_nl6_obj_presscars_12
+bsl vehicle 2113 dimensions=(2.07, 1.59, 4.91) source=bsl_nl6_obj_presscars_13
+bsl vehicle 2118 dimensions=(1.68, 1.81, 4.50) source=bsl_nl6_obj_presscars_14
+bsl vehicle 2121 dimensions=(1.41, 0.57, 4.53) source=bsl_nl6_obj_presscars_15
+bsl vehicle 2127 dimensions=(1.86, 1.40, 4.50) source=bsl_nl6_obj_presscars_07
+bsl vehicle 2130 dimensions=(2.04, 1.62, 4.77) source=bsl_nl6_obj_presscars_08
+bsl vehicle 2132 dimensions=(1.85, 1.39, 4.51) source=bsl_nl6_obj_presscars_09
+bsl vehicle 2133 dimensions=(1.63, 1.48, 4.44) source=bsl_nl6_obj_presscars_10
+bsl vehicle 2142 dimensions=(1.76, 1.44, 4.42) source=bsl_nl6_obj_presscars_11
+bsl vehicle 2161 dimensions=(1.92, 1.55, 4.50) source=bsl_nl6_obj_presscars_12
+bsl vehicle 2163 dimensions=(2.07, 1.59, 4.91) source=bsl_nl6_obj_presscars_13
+bsl vehicle 2171 dimensions=(1.68, 1.81, 4.50) source=bsl_nl6_obj_presscars_14
+bsl vehicle 2174 dimensions=(1.41, 0.57, 4.53) source=bsl_nl6_obj_presscars_15
+bsl vehicle 2184 dimensions=(1.86, 1.40, 4.50) source=bsl_nl6_obj_presscars_07
+bsl vehicle 2186 dimensions=(2.04, 1.62, 4.77) source=bsl_nl6_obj_presscars_08
+bsl vehicle 2189 dimensions=(1.85, 1.39, 4.51) source=bsl_nl6_obj_presscars_09
+bsl vehicle 2190 dimensions=(1.63, 1.48, 4.44) source=bsl_nl6_obj_presscars_10
+bsl vehicle 2191 dimensions=(1.76, 1.44, 4.42) source=bsl_nl6_obj_presscars_11
+bsl vehicle 2193 dimensions=(1.92, 1.55, 4.50) source=bsl_nl6_obj_presscars_12
+bsl vehicle 2198 dimensions=(2.07, 1.59, 4.91) source=bsl_nl6_obj_presscars_13
+bsl vehicle 2199 dimensions=(1.68, 1.81, 4.50) source=bsl_nl6_obj_presscars_14
+bsl vehicle 2202 dimensions=(1.41, 0.57, 4.53) source=bsl_nl6_obj_presscars_15
+bsl vehicle 2206 dimensions=(1.86, 1.40, 4.50) source=bsl_nl6_obj_presscars_07
+bsl vehicle 2209 dimensions=(2.04, 1.62, 4.77) source=bsl_nl6_obj_presscars_08
+bsl vehicle 2211 dimensions=(1.85, 1.39, 4.51) source=bsl_nl6_obj_presscars_09
+bsl vehicle 2213 dimensions=(1.63, 1.48, 4.44) source=bsl_nl6_obj_presscars_10
+bsl vehicle 2214 dimensions=(1.76, 1.44, 4.42) source=bsl_nl6_obj_presscars_11
+bsl vehicle 2215 dimensions=(1.92, 1.55, 4.50) source=bsl_nl6_obj_presscars_12
+bsl vehicle 2217 dimensions=(2.07, 1.59, 4.91) source=bsl_nl6_obj_presscars_13
+bsl vehicle 2223 dimensions=(1.68, 1.81, 4.50) source=bsl_nl6_obj_presscars_14
+bsl vehicle 2225 dimensions=(1.41, 0.57, 4.53) source=bsl_nl6_obj_presscars_15
+bsl vehicle 2226 dimensions=(1.86, 1.40, 4.50) source=bsl_nl6_obj_presscars_07
+bsl vehicle 2263 dimensions=(2.04, 1.62, 4.77) source=bsl_nl6_obj_presscars_08
+bsl vehicle 2265 dimensions=(1.85, 1.39, 4.51) source=bsl_nl6_obj_presscars_09
+bsl vehicle 2269 dimensions=(1.63, 1.48, 4.44) source=bsl_nl6_obj_presscars_10
+bsl vehicle 2278 dimensions=(1.76, 1.44, 4.42) source=bsl_nl6_obj_presscars_11
+bsl vehicle 2287 dimensions=(1.92, 1.55, 4.50) source=bsl_nl6_obj_presscars_12
+bsl vehicle 2364 dimensions=(2.07, 1.59, 4.91) source=bsl_nl6_obj_presscars_13
+bsl vehicle 2367 dimensions=(1.68, 1.81, 4.50) source=bsl_nl6_obj_presscars_14
+bsl vehicle 2376 dimensions=(1.41, 0.57, 4.53) source=bsl_nl6_obj_presscars_15
+bsl vehicle 2377 dimensions=(1.86, 1.40, 4.50) source=bsl_nl6_obj_presscars_07
+bsl vehicle 2378 dimensions=(2.04, 1.62, 4.77) source=bsl_nl6_obj_presscars_08
+bsl vehicle 2379 dimensions=(1.85, 1.39, 4.51) source=bsl_nl6_obj_presscars_09
+bsl vehicle 2382 dimensions=(1.63, 1.48, 4.44) source=bsl_nl6_obj_presscars_10
+bsl vehicle 2383 dimensions=(1.76, 1.44, 4.42) source=bsl_nl6_obj_presscars_11
+bsl vehicle 2391 dimensions=(1.92, 1.55, 4.50) source=bsl_nl6_obj_presscars_12
+bsl vehicle 2394 dimensions=(2.07, 1.59, 4.91) source=bsl_nl6_obj_presscars_13
+bsl vehicle 2396 dimensions=(1.68, 1.81, 4.50) source=bsl_nl6_obj_presscars_14
+Start vehicle 1 dimensions=(1.86, 1.40, 4.50) source=bsl_nl6_obj_presscars_07
+Start vehicle 2 dimensions=(2.04, 1.62, 4.77) source=bsl_nl6_obj_presscars_08
+Start vehicle 3 dimensions=(1.85, 1.39, 4.51) source=bsl_nl6_obj_presscars_09
+Start vehicle 4 dimensions=(1.63, 1.48, 4.44) source=bsl_nl6_obj_presscars_10
+Start vehicle 5 dimensions=(1.76, 1.44, 4.42) source=bsl_nl6_obj_presscars_11
+bsl vehicle 2080 dimensions=(1.76, 1.44, 4.42) source=bsl_nl6_obj_presscars_11
+bsl vehicle 2412 dimensions=(1.92, 1.55, 4.50) source=bsl_nl6_obj_presscars_12
+Updated parked instances and simple colliders=87. Principal geometry axes used; visual orientation review required.

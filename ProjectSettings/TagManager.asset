@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - SetData
+  - Splines/SideView
+  - Splines/DashPath
+  - Splines/Quickstep
+  - Surge Engine/WallJump
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Character
+  - Water
+  - UI
+  - 
+  - ObjectCollider
+  - Collision
+  - Ring
+  - Homing
+  - WaterCollision
+  - Enemy
+  - EnemyRagdoll
+  - 
+  - Rail
+  - Breakable
+  - BrokenPiece
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: ParticleUI
+    uniqueID: 3215898885
+    locked: 0
+  m_RenderingLayers:
+  - Default
+  - HE1

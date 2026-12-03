@@ -1,0 +1,4 @@
+Live Play Mode audio output probe. Hardware speaker listening not available.
+t=2,02; playing=True; starts=1; cursor=1,984; volume=0,550; RMS=0,000000; activeCopies=1; stageFMOD=none
+t=5,02; playing=True; starts=1; cursor=4,992; volume=0,550; RMS=0,102104; activeCopies=1; stageFMOD=none
+t=8,02; playing=True; starts=1; cursor=8,000; volume=0,550; RMS=0,059328; activeCopies=1; stageFMOD=none

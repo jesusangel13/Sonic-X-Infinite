@@ -1,0 +1,130 @@
+Automatic observation of real running scene. No teleport or direct damage.
+t=0,00; state=Pursuit; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.09, 0.99, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=GameCamera(Clone); sfx=1; particles=96
+t=0,50; state=Pursuit; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.09, 0.99, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=GameCamera(Clone); sfx=1; particles=96
+t=1,00; state=Pursuit; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.09, 0.99, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=GameCamera(Clone); sfx=1; particles=96
+t=1,51; state=Pursuit; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.09, 0.99, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=GameCamera(Clone); sfx=1; particles=96
+t=2,01; state=Pursuit; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.09, 0.99, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=GameCamera(Clone); sfx=1; particles=96
+t=2,51; state=Pursuit; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.09, 0.99, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=GameCamera(Clone); sfx=1; particles=96
+t=3,01; state=Pursuit; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.09, 0.99, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=GameCamera(Clone); sfx=1; particles=96
+t=3,52; state=Pursuit; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.09, 0.99, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=GameCamera(Clone); sfx=1; particles=96
+t=4,02; state=Pursuit; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.09, 0.99, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=GameCamera(Clone); sfx=1; particles=96
+t=4,52; state=Pursuit; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.09, 0.99, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=GameCamera(Clone); sfx=1; particles=96
+t=5,03; state=Pursuit; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.09, 0.99, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=GameCamera(Clone); sfx=1; particles=96
+t=5,53; state=Telegraph; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.09, 0.99, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=GameCamera(Clone); sfx=2; particles=96
+t=6,03; state=Telegraph; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.09, 0.99, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=GameCamera(Clone); sfx=2; particles=96
+t=6,53; state=Telegraph; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.09, 0.99, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=GameCamera(Clone); sfx=2; particles=96
+t=7,03; state=Throw; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.09, 0.99, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=GameCamera(Clone); sfx=3; particles=96
+t=7,54; state=Throw; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.09, 0.99, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=GameCamera(Clone); sfx=3; particles=96
+t=8,04; state=Throw; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.09, 0.99, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=GameCamera(Clone); sfx=3; particles=96
+t=8,55; state=Throw; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.09, 0.99, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=GameCamera(Clone); sfx=3; particles=96
+t=9,05; state=Waiting; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.19, 0.99, -0.55); velocity=2,66; dead=True; HP=3; rings=0; camera=GameCamera(Clone); sfx=3; particles=99
+t=9,55; state=Waiting; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.80, 0.98, -0.62); velocity=0,00; dead=True; HP=3; rings=0; camera=GameCamera(Clone); sfx=3; particles=96
+t=10,05; state=Waiting; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.80, 0.98, -0.62); velocity=0,00; dead=True; HP=3; rings=0; camera=GameCamera(Clone); sfx=3; particles=96
+t=10,56; state=Waiting; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.80, 0.98, -0.62); velocity=0,00; dead=True; HP=3; rings=0; camera=GameCamera(Clone); sfx=3; particles=96
+t=11,17; state=Waiting; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.80, 0.98, -0.62); velocity=0,00; dead=True; HP=3; rings=0; camera=GameCamera(Clone); sfx=3; particles=96
+t=11,67; state=Waiting; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.80, 0.98, -0.62); velocity=0,00; dead=True; HP=3; rings=0; camera=GameCamera(Clone); sfx=3; particles=96
+t=12,57; state=Introduction; intro=True; completed=0; boost=75,00/75,00; input=False; player=(15.09, 2.09, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=Silver Intro Camera; sfx=1; particles=96
+t=13,07; state=Introduction; intro=True; completed=0; boost=75,00/75,00; input=False; player=(15.09, 2.09, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=Silver Intro Camera; sfx=1; particles=96
+t=13,57; state=Introduction; intro=True; completed=0; boost=75,00/75,00; input=False; player=(15.09, 2.09, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=Silver Intro Camera; sfx=1; particles=96
+t=14,07; state=Introduction; intro=True; completed=0; boost=75,00/75,00; input=False; player=(15.09, 2.09, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=Silver Intro Camera; sfx=1; particles=96
+t=14,57; state=Introduction; intro=True; completed=0; boost=75,00/75,00; input=False; player=(15.09, 2.09, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=Silver Intro Camera; sfx=1; particles=96
+t=15,08; state=Introduction; intro=True; completed=0; boost=75,00/75,00; input=False; player=(15.09, 2.09, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=Silver Intro Camera; sfx=1; particles=96
+t=15,58; state=Introduction; intro=True; completed=0; boost=75,00/75,00; input=False; player=(15.09, 2.09, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=Silver Intro Camera; sfx=1; particles=96
+t=16,08; state=Introduction; intro=True; completed=0; boost=75,00/75,00; input=False; player=(15.09, 2.09, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=Silver Intro Camera; sfx=1; particles=96
+t=16,58; state=Introduction; intro=True; completed=0; boost=75,00/75,00; input=False; player=(15.09, 2.09, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=Silver Intro Camera; sfx=1; particles=96
+t=17,08; state=Introduction; intro=True; completed=0; boost=75,00/75,00; input=False; player=(15.09, 2.09, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=Silver Intro Camera; sfx=1; particles=96
+t=17,58; state=Introduction; intro=True; completed=0; boost=75,00/75,00; input=False; player=(15.09, 2.09, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=Silver Intro Camera; sfx=1; particles=96
+t=18,08; state=Introduction; intro=True; completed=0; boost=75,00/75,00; input=False; player=(15.09, 2.09, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=Silver Intro Camera; sfx=1; particles=96
+t=18,58; state=Introduction; intro=True; completed=0; boost=75,00/75,00; input=False; player=(15.09, 2.09, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=Silver Intro Camera; sfx=1; particles=96
+t=19,09; state=Introduction; intro=True; completed=0; boost=75,00/75,00; input=False; player=(15.09, 2.09, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=Silver Intro Camera; sfx=1; particles=96
+t=19,59; state=Introduction; intro=True; completed=0; boost=75,00/75,00; input=False; player=(15.09, 2.09, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=Silver Intro Camera; sfx=1; particles=96
+t=20,09; state=Introduction; intro=True; completed=0; boost=75,00/75,00; input=False; player=(15.09, 2.09, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=Silver Intro Camera; sfx=1; particles=96
+t=20,60; state=Introduction; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.09, 2.03, -0.54); velocity=2,10; dead=False; HP=3; rings=0; camera=GameCamera(Clone); sfx=1; particles=96
+t=21,10; state=Pursuit; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.09, 0.99, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=GameCamera(Clone); sfx=1; particles=96
+t=21,60; state=Pursuit; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.09, 0.99, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=GameCamera(Clone); sfx=1; particles=96
+t=22,10; state=Pursuit; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.09, 0.99, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=GameCamera(Clone); sfx=1; particles=96
+t=22,61; state=Pursuit; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.09, 0.99, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=GameCamera(Clone); sfx=1; particles=96
+t=23,11; state=Pursuit; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.09, 0.99, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=GameCamera(Clone); sfx=1; particles=96
+t=23,61; state=Pursuit; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.09, 0.99, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=GameCamera(Clone); sfx=1; particles=96
+t=24,12; state=Pursuit; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.09, 0.99, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=GameCamera(Clone); sfx=1; particles=96
+t=24,62; state=Pursuit; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.09, 0.99, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=GameCamera(Clone); sfx=1; particles=96
+t=25,12; state=Pursuit; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.09, 0.99, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=GameCamera(Clone); sfx=1; particles=96
+t=25,63; state=Pursuit; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.09, 0.99, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=GameCamera(Clone); sfx=1; particles=96
+t=26,13; state=Pursuit; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.09, 0.99, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=GameCamera(Clone); sfx=1; particles=96
+t=26,64; state=Pursuit; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.09, 0.99, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=GameCamera(Clone); sfx=1; particles=96
+t=27,14; state=Pursuit; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.09, 0.99, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=GameCamera(Clone); sfx=1; particles=96
+t=27,65; state=Pursuit; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.09, 0.99, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=GameCamera(Clone); sfx=1; particles=96
+t=28,15; state=Pursuit; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.09, 0.99, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=GameCamera(Clone); sfx=1; particles=96
+t=28,65; state=Pursuit; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.09, 0.99, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=GameCamera(Clone); sfx=1; particles=96
+t=29,16; state=Telegraph; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.09, 0.99, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=GameCamera(Clone); sfx=2; particles=96
+t=29,66; state=Telegraph; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.09, 0.99, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=GameCamera(Clone); sfx=2; particles=96
+t=30,16; state=Telegraph; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.09, 0.99, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=GameCamera(Clone); sfx=2; particles=96
+t=30,67; state=Throw; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.09, 0.99, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=GameCamera(Clone); sfx=3; particles=96
+t=31,17; state=Throw; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.09, 0.99, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=GameCamera(Clone); sfx=3; particles=96
+t=31,67; state=Throw; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.09, 0.99, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=GameCamera(Clone); sfx=3; particles=96
+t=32,18; state=Throw; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.09, 0.99, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=GameCamera(Clone); sfx=3; particles=96
+t=32,68; state=Throw; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.09, 0.99, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=GameCamera(Clone); sfx=3; particles=96
+t=33,18; state=Waiting; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.80, 0.98, -0.62); velocity=0,00; dead=True; HP=3; rings=0; camera=GameCamera(Clone); sfx=3; particles=96
+t=33,69; state=Waiting; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.80, 0.98, -0.62); velocity=0,00; dead=True; HP=3; rings=0; camera=GameCamera(Clone); sfx=3; particles=96
+t=34,19; state=Waiting; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.80, 0.98, -0.62); velocity=0,00; dead=True; HP=3; rings=0; camera=GameCamera(Clone); sfx=3; particles=96
+t=34,69; state=Waiting; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.80, 0.98, -0.62); velocity=0,00; dead=True; HP=3; rings=0; camera=GameCamera(Clone); sfx=3; particles=96
+t=35,19; state=Waiting; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.80, 0.98, -0.62); velocity=0,00; dead=True; HP=3; rings=0; camera=GameCamera(Clone); sfx=3; particles=96
+t=35,89; state=Introduction; intro=True; completed=0; boost=75,00/75,00; input=False; player=(15.09, 2.09, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=Silver Intro Camera; sfx=1; particles=96
+t=36,39; state=Introduction; intro=True; completed=0; boost=75,00/75,00; input=False; player=(15.09, 2.09, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=Silver Intro Camera; sfx=1; particles=96
+t=36,90; state=Introduction; intro=True; completed=0; boost=75,00/75,00; input=False; player=(15.09, 2.09, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=Silver Intro Camera; sfx=1; particles=96
+t=37,40; state=Introduction; intro=True; completed=0; boost=75,00/75,00; input=False; player=(15.09, 2.09, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=Silver Intro Camera; sfx=1; particles=96
+t=37,90; state=Introduction; intro=True; completed=0; boost=75,00/75,00; input=False; player=(15.09, 2.09, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=Silver Intro Camera; sfx=1; particles=96
+t=38,41; state=Introduction; intro=True; completed=0; boost=75,00/75,00; input=False; player=(15.09, 2.09, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=Silver Intro Camera; sfx=1; particles=96
+t=38,91; state=Introduction; intro=True; completed=0; boost=75,00/75,00; input=False; player=(15.09, 2.09, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=Silver Intro Camera; sfx=1; particles=96
+t=39,41; state=Introduction; intro=True; completed=0; boost=75,00/75,00; input=False; player=(15.09, 2.09, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=Silver Intro Camera; sfx=1; particles=96
+t=39,91; state=Introduction; intro=True; completed=0; boost=75,00/75,00; input=False; player=(15.09, 2.09, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=Silver Intro Camera; sfx=1; particles=96
+t=40,42; state=Introduction; intro=True; completed=0; boost=75,00/75,00; input=False; player=(15.09, 2.09, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=Silver Intro Camera; sfx=1; particles=96
+t=40,92; state=Introduction; intro=True; completed=0; boost=75,00/75,00; input=False; player=(15.09, 2.09, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=Silver Intro Camera; sfx=1; particles=96
+t=41,42; state=Introduction; intro=True; completed=0; boost=75,00/75,00; input=False; player=(15.09, 2.09, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=Silver Intro Camera; sfx=1; particles=96
+t=41,92; state=Introduction; intro=True; completed=0; boost=75,00/75,00; input=False; player=(15.09, 2.09, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=Silver Intro Camera; sfx=1; particles=96
+t=42,42; state=Introduction; intro=True; completed=0; boost=75,00/75,00; input=False; player=(15.09, 2.09, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=Silver Intro Camera; sfx=1; particles=96
+t=42,93; state=Introduction; intro=True; completed=0; boost=75,00/75,00; input=False; player=(15.09, 2.09, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=Silver Intro Camera; sfx=1; particles=96
+t=43,43; state=Introduction; intro=True; completed=0; boost=75,00/75,00; input=False; player=(15.09, 2.09, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=Silver Intro Camera; sfx=1; particles=96
+t=43,93; state=Introduction; intro=True; completed=0; boost=75,00/75,00; input=False; player=(15.09, 2.09, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=Silver Intro Camera; sfx=1; particles=96
+t=44,44; state=Pursuit; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.09, 0.99, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=GameCamera(Clone); sfx=1; particles=96
+t=44,94; state=Pursuit; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.09, 0.99, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=GameCamera(Clone); sfx=1; particles=96
+t=45,45; state=Pursuit; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.09, 0.99, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=GameCamera(Clone); sfx=1; particles=96
+t=45,95; state=Pursuit; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.09, 0.99, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=GameCamera(Clone); sfx=1; particles=96
+t=46,45; state=Pursuit; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.09, 0.99, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=GameCamera(Clone); sfx=1; particles=96
+t=46,95; state=Pursuit; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.09, 0.99, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=GameCamera(Clone); sfx=1; particles=96
+t=47,45; state=Pursuit; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.09, 0.99, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=GameCamera(Clone); sfx=1; particles=96
+t=47,95; state=Pursuit; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.09, 0.99, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=GameCamera(Clone); sfx=1; particles=96
+t=48,45; state=Pursuit; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.09, 0.99, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=GameCamera(Clone); sfx=1; particles=96
+t=48,96; state=Pursuit; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.09, 0.99, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=GameCamera(Clone); sfx=1; particles=96
+t=49,46; state=Pursuit; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.09, 0.99, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=GameCamera(Clone); sfx=1; particles=96
+t=49,96; state=Pursuit; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.09, 0.99, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=GameCamera(Clone); sfx=1; particles=96
+t=50,47; state=Pursuit; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.09, 0.99, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=GameCamera(Clone); sfx=1; particles=96
+t=50,97; state=Pursuit; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.09, 0.99, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=GameCamera(Clone); sfx=1; particles=96
+t=51,48; state=Pursuit; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.09, 0.99, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=GameCamera(Clone); sfx=1; particles=96
+t=51,98; state=Pursuit; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.09, 0.99, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=GameCamera(Clone); sfx=1; particles=96
+t=52,48; state=Telegraph; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.09, 0.99, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=GameCamera(Clone); sfx=2; particles=96
+t=52,98; state=Telegraph; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.09, 0.99, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=GameCamera(Clone); sfx=2; particles=96
+t=53,48; state=Telegraph; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.09, 0.99, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=GameCamera(Clone); sfx=2; particles=96
+t=53,98; state=Throw; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.09, 0.99, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=GameCamera(Clone); sfx=3; particles=96
+t=54,48; state=Throw; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.09, 0.99, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=GameCamera(Clone); sfx=3; particles=96
+t=54,99; state=Throw; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.09, 0.99, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=GameCamera(Clone); sfx=3; particles=96
+t=55,50; state=Throw; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.09, 0.99, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=GameCamera(Clone); sfx=3; particles=96
+t=56,00; state=Throw; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.09, 0.99, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=GameCamera(Clone); sfx=3; particles=96
+t=56,50; state=Waiting; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.80, 0.98, -0.62); velocity=0,00; dead=True; HP=3; rings=0; camera=GameCamera(Clone); sfx=3; particles=98
+t=57,01; state=Waiting; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.80, 0.98, -0.62); velocity=0,00; dead=True; HP=3; rings=0; camera=GameCamera(Clone); sfx=3; particles=96
+t=57,51; state=Waiting; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.80, 0.98, -0.62); velocity=0,00; dead=True; HP=3; rings=0; camera=GameCamera(Clone); sfx=3; particles=96
+t=58,02; state=Waiting; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.80, 0.98, -0.62); velocity=0,00; dead=True; HP=3; rings=0; camera=GameCamera(Clone); sfx=3; particles=96
+t=58,52; state=Waiting; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.80, 0.98, -0.62); velocity=0,00; dead=True; HP=3; rings=0; camera=GameCamera(Clone); sfx=3; particles=96
+t=59,02; state=Waiting; intro=False; completed=1; boost=75,00/75,00; input=True; player=(15.80, 0.98, -0.62); velocity=0,00; dead=True; HP=3; rings=0; camera=GameCamera(Clone); sfx=3; particles=96
+t=59,60; state=Introduction; intro=True; completed=0; boost=75,00/75,00; input=False; player=(15.09, 2.09, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=Silver Intro Camera; sfx=1; particles=96
+t=60,10; state=Introduction; intro=True; completed=0; boost=75,00/75,00; input=False; player=(15.09, 2.09, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=Silver Intro Camera; sfx=1; particles=96
+t=60,60; state=Introduction; intro=True; completed=0; boost=75,00/75,00; input=False; player=(15.09, 2.09, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=Silver Intro Camera; sfx=1; particles=96
+t=61,10; state=Introduction; intro=True; completed=0; boost=75,00/75,00; input=False; player=(15.09, 2.09, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=Silver Intro Camera; sfx=1; particles=96
+t=61,61; state=Introduction; intro=True; completed=0; boost=75,00/75,00; input=False; player=(15.09, 2.09, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=Silver Intro Camera; sfx=1; particles=96
+t=62,11; state=Introduction; intro=True; completed=0; boost=75,00/75,00; input=False; player=(15.09, 2.09, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=Silver Intro Camera; sfx=1; particles=96
+t=62,61; state=Introduction; intro=True; completed=0; boost=75,00/75,00; input=False; player=(15.09, 2.09, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=Silver Intro Camera; sfx=1; particles=96
+t=63,11; state=Introduction; intro=True; completed=0; boost=75,00/75,00; input=False; player=(15.09, 2.09, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=Silver Intro Camera; sfx=1; particles=96
+t=63,62; state=Introduction; intro=True; completed=0; boost=75,00/75,00; input=False; player=(15.09, 2.09, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=Silver Intro Camera; sfx=1; particles=96
+t=64,12; state=Introduction; intro=True; completed=0; boost=75,00/75,00; input=False; player=(15.09, 2.09, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=Silver Intro Camera; sfx=1; particles=96
+t=64,62; state=Introduction; intro=True; completed=0; boost=75,00/75,00; input=False; player=(15.09, 2.09, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=Silver Intro Camera; sfx=1; particles=96
+t=65,12; state=Introduction; intro=True; completed=0; boost=75,00/75,00; input=False; player=(15.09, 2.09, -0.54); velocity=0,00; dead=False; HP=3; rings=0; camera=Silver Intro Camera; sfx=1; particles=96

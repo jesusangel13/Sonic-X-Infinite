@@ -1,0 +1,5 @@
+Lava uses existing HDRP Shader Graph with Time/Offset; renderers=1
+Original ring prefab, surface-tested short rows along car/road anchors. Count=308 rejected=218. Not exact video coordinates.
+Existing decorative vehicles preserved=87; ground-height adjustments=87
+Original procedural ambient emitters=71; no dynamic lights; approximate decorative placement; visual/performance review pending.
+Saved jefe only. Intro Timeline=8.5s; original Sonic controller/HUD unchanged. Original synthesized audio, not extracted game SFX. Rings=308; cars=87. Reference-inspired placement, not frame-exact. Play Mode validation pending.

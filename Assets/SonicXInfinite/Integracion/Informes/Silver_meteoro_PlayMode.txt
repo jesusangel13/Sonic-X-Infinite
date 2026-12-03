@@ -1,0 +1,3 @@
+Arranged last-hit phase through reflection, original player unchanged. Visual sample at ~0.8 seconds after warning.
+state=Throw; HP=1; formations=1
+renderer=Bsl_obj_meteorsmash; bounds=Center: (1.52, 1.60, 1.62), Extents: (6.61, 5.63, 6.60); finite=True

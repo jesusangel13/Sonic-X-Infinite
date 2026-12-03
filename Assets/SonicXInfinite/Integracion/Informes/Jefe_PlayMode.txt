@@ -1,0 +1,47 @@
+Live observation, no automatic hits or player modifications.
+t=0,00; state=Introduction; HP=3; attacks=0; boss=(-6.06, 4.80, 1.80); Sonic=(15.09, 2.09, -0.54); dead=False; modelBounds=(1.13, 1.38, 1.11); projectiles=0
+lavaST=(1.00, 1.00, 0.00, 0.00)
+t=3,01; state=Vulnerable; HP=3; attacks=0; boss=(3.16, 4.59, 0.78); Sonic=(15.09, 0.99, -0.54); dead=False; modelBounds=(1.13, 1.38, 1.11); projectiles=0
+lavaST=(1.00, 1.00, 0.05, 0.03)
+t=6,01; state=Vulnerable; HP=3; attacks=0; boss=(3.16, 4.59, 0.78); Sonic=(15.09, 0.99, -0.54); dead=False; modelBounds=(1.13, 1.38, 1.11); projectiles=0
+lavaST=(1.00, 1.00, 0.11, 0.05)
+t=9,01; state=Vulnerable; HP=3; attacks=0; boss=(3.16, 4.59, 0.78); Sonic=(15.09, 0.99, -0.54); dead=False; modelBounds=(1.13, 1.38, 1.11); projectiles=0
+lavaST=(1.00, 1.00, 0.16, 0.08)
+t=12,02; state=Vulnerable; HP=3; attacks=0; boss=(3.16, 4.59, 0.78); Sonic=(15.09, 0.99, -0.54); dead=False; modelBounds=(1.13, 1.38, 1.11); projectiles=0
+lavaST=(1.00, 1.00, 0.22, 0.11)
+t=15,02; state=Vulnerable; HP=3; attacks=0; boss=(3.16, 4.59, 0.78); Sonic=(15.09, 0.99, -0.54); dead=False; modelBounds=(1.13, 1.38, 1.11); projectiles=0
+lavaST=(1.00, 1.00, 0.27, 0.14)
+t=18,02; state=Vulnerable; HP=3; attacks=0; boss=(3.16, 4.59, 0.78); Sonic=(15.09, 0.99, -0.54); dead=False; modelBounds=(1.13, 1.38, 1.11); projectiles=0
+lavaST=(1.00, 1.00, 0.32, 0.16)
+t=21,02; state=Vulnerable; HP=3; attacks=0; boss=(3.16, 4.59, 0.78); Sonic=(15.09, 0.99, -0.54); dead=False; modelBounds=(1.13, 1.38, 1.11); projectiles=0
+lavaST=(1.00, 1.00, 0.38, 0.19)
+t=24,02; state=Hit; HP=2; attacks=0; boss=(3.16, 4.59, 0.78); Sonic=(4.48, 8.74, 0.63); dead=False; modelBounds=(1.13, 1.38, 1.11); projectiles=0
+lavaST=(1.00, 1.00, 0.43, 0.22)
+t=27,03; state=Pursuit; HP=2; attacks=0; boss=(-13.41, 2.37, 2.62); Sonic=(4.48, 0.97, 0.63); dead=False; modelBounds=(1.13, 1.38, 1.11); projectiles=0
+lavaST=(1.00, 1.00, 0.49, 0.24)
+t=30,03; state=Pursuit; HP=2; attacks=0; boss=(-13.41, 2.37, 2.62); Sonic=(4.48, 0.97, 0.63); dead=False; modelBounds=(1.13, 1.38, 1.11); projectiles=0
+lavaST=(1.00, 1.00, 0.54, 0.27)
+t=33,04; state=Pursuit; HP=2; attacks=0; boss=(-13.41, 2.37, 2.62); Sonic=(4.48, 0.97, 0.63); dead=False; modelBounds=(1.13, 1.38, 1.11); projectiles=0
+lavaST=(1.00, 1.00, 0.59, 0.30)
+t=36,04; state=Throw; HP=2; attacks=0; boss=(-13.41, 2.37, 2.62); Sonic=(4.48, 0.97, 0.63); dead=False; modelBounds=(1.13, 1.38, 1.11); projectiles=2
+lavaST=(1.00, 1.00, 0.65, 0.32)
+t=38,82; state=Introduction; HP=3; attacks=0; boss=(-6.61, 5.02, 1.86); Sonic=(15.09, 2.09, -0.54); dead=False; modelBounds=(1.13, 1.38, 1.11); projectiles=0
+lavaST=(1.00, 1.00, 0.70, 0.35)
+t=41,76; state=Introduction; HP=3; attacks=0; boss=(-2.80, 2.39, 1.44); Sonic=(15.09, 0.99, -0.54); dead=False; modelBounds=(1.13, 1.38, 1.11); projectiles=0
+lavaST=(1.00, 1.00, 0.75, 0.38)
+t=44,76; state=Pursuit; HP=3; attacks=0; boss=(-2.80, 2.39, 1.44); Sonic=(15.09, 0.99, -0.54); dead=False; modelBounds=(1.13, 1.38, 1.11); projectiles=0
+lavaST=(1.00, 1.00, 0.81, 0.40)
+t=47,76; state=Pursuit; HP=3; attacks=0; boss=(-2.80, 2.39, 1.44); Sonic=(15.09, 0.99, -0.54); dead=False; modelBounds=(1.13, 1.38, 1.11); projectiles=0
+lavaST=(1.00, 1.00, 0.86, 0.43)
+t=50,76; state=Pursuit; HP=3; attacks=0; boss=(-2.80, 2.39, 1.44); Sonic=(15.09, 0.99, -0.54); dead=False; modelBounds=(1.13, 1.38, 1.11); projectiles=0
+lavaST=(1.00, 1.00, 0.91, 0.46)
+t=53,76; state=Waiting; HP=3; attacks=0; boss=(-6.78, 5.09, 1.88); Sonic=(15.80, 0.98, -0.62); dead=True; modelBounds=(1.00, 1.38, 1.02); projectiles=0
+lavaST=(1.00, 1.00, 0.97, 0.48)
+t=56,36; state=Introduction; HP=3; attacks=0; boss=(-2.88, 2.57, 1.45); Sonic=(15.09, 0.99, -0.54); dead=False; modelBounds=(1.13, 1.38, 1.11); projectiles=0
+lavaST=(1.00, 1.00, 0.01, 0.51)
+t=59,37; state=Introduction; HP=3; attacks=0; boss=(-2.80, 2.39, 1.44); Sonic=(15.09, 0.99, -0.54); dead=False; modelBounds=(1.13, 1.38, 1.11); projectiles=0
+lavaST=(1.00, 1.00, 0.07, 0.53)
+t=62,36; state=Pursuit; HP=3; attacks=0; boss=(-2.80, 2.39, 1.44); Sonic=(15.09, 0.99, -0.54); dead=False; modelBounds=(1.13, 1.38, 1.11); projectiles=0
+lavaST=(1.00, 1.00, 0.12, 0.56)
+t=65,37; state=Pursuit; HP=3; attacks=0; boss=(-2.80, 2.39, 1.44); Sonic=(15.09, 0.99, -0.54); dead=False; modelBounds=(1.13, 1.38, 1.11); projectiles=0
+lavaST=(1.00, 1.00, 0.18, 0.59)

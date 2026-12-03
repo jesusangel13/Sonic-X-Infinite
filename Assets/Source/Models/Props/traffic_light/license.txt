@@ -1,0 +1,11 @@
+Model Information:
+* title:	Traffic Light
+* source:	https://sketchfab.com/3d-models/traffic-light-240630f6755d43d6bb0af54f7f2d135b
+* author:	miwaVV (https://sketchfab.com/mishel1337)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Traffic Light" (https://sketchfab.com/3d-models/traffic-light-240630f6755d43d6bb0af54f7f2d135b) by miwaVV (https://sketchfab.com/mishel1337) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

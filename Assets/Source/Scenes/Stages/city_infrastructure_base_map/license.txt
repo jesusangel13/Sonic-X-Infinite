@@ -1,0 +1,11 @@
+Model Information:
+* title:	City Infrastructure Base Map
+* source:	https://sketchfab.com/3d-models/city-infrastructure-base-map-ee4a3074c579409ab65e68555845f1a8
+* author:	PropShop™ (https://sketchfab.com/syedabbas0815)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "City Infrastructure Base Map" (https://sketchfab.com/3d-models/city-infrastructure-base-map-ee4a3074c579409ab65e68555845f1a8) by PropShop™ (https://sketchfab.com/syedabbas0815) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

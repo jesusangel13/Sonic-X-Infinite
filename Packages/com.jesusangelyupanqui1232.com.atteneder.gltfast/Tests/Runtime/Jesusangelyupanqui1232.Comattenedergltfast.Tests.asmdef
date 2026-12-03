@@ -1,0 +1,11 @@
+{
+    "name": "Jesusangelyupanqui1232.Comattenedergltfast.Tests",
+    "references": [
+        "Jesusangelyupanqui1232.Comattenedergltfast"
+    ],
+    "optionalUnityReferences": [
+        "TestAssemblies"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": []
+}

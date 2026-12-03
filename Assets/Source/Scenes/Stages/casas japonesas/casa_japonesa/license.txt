@@ -1,0 +1,11 @@
+Model Information:
+* title:	Casa Japonesa
+* source:	https://sketchfab.com/3d-models/casa-japonesa-7b838216ba244d9f8815633105590806
+* author:	legendarydaru (https://sketchfab.com/LegendaryDaru)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Casa Japonesa" (https://sketchfab.com/3d-models/casa-japonesa-7b838216ba244d9f8815633105590806) by legendarydaru (https://sketchfab.com/LegendaryDaru) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

@@ -1,0 +1,23 @@
+﻿using SurgeEngine.Source.Code.Core.Character.System;
+using UnityEngine;
+
+namespace SurgeEngine.Source.Code.Gameplay.CommonObjects.Player
+{
+    public class CollisionSenderToContact : MonoBehaviour
+    {
+        private StageObject contact;
+
+        private void Awake()
+        {
+            contact = GetComponentInParent<StageObject>();
+        }
+
+        private void OnTriggerEnter(Collider other)
+        {
+            if (other.TryGetComponent(out CharacterBase ctx))
+            {
+                contact.OnEnter(other, ctx);
+            }
+        }
+    }
+}

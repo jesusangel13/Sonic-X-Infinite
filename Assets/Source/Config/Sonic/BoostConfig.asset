@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 959a48272f5e4a46ad24c47587811c49, type: 3}
+  m_Name: BoostConfig
+  m_EditorClassIdentifier: 
+  startSpeed: 50
+  airBoostSpeed: 40
+  startDrain: 3
+  energyDrain: 5.5
+  turnSpeedMultiplier: 0.4
+  topSpeedMultiplier: 1.5
+  maxBoostSpeed: 70
+  magnetRadius: 5
+  magnetRingMask:
+    serializedVersion: 2
+    m_Bits: 512
+  acceleration: 25
+  startBoostCapacity: 0
+  boostCapacity: 75
+  ringEnergyAddition: 1.5
+  driftEnergyAddition: 6
+  inAirTime: 0.7
+  keepTime: 0.3

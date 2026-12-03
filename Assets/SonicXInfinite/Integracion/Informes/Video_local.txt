@@ -1,0 +1,3 @@
+Duration=125,5; fps=30; dimensions=1918x1078
+Captured 0
+Timeout en muestra 1

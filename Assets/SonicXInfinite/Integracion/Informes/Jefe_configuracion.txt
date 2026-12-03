@@ -1,0 +1,4 @@
+Scene: Assets/Source/Scenes/Stages/jefe.unity
+Spawn unchanged: (15.09, 1.09, -0.54)
+Silver clips=44; rigid original props=9; lava renderers animated=1
+Original Sonic/HUD/rings/boost/music/camera/spawn components not edited. Encounter and lava require Play Mode testing. Not an exact recreation of the reference.

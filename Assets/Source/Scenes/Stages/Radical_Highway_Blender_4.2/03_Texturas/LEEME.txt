@@ -1,0 +1,1 @@
+Materiales procedurales originales contenidos en el maestro y biblioteca de materiales. Asfalto: Noise + ColorRamp + Bump. Las ventanas y marcas son geometria independiente. No hay texturas descargadas. En Unity reconstruir shaders; FBX no conserva los nodos de Blender.

@@ -1,0 +1,17 @@
+using System;using System.IO;using System.Linq;using UnityEditor;using UnityEngine;using UnityEngine.InputSystem;using UnityEngine.InputSystem.LowLevel;using SonicXInfinite.Integracion;using SurgeEngine.Source.Code.Core.Character.System;
+[InitializeOnLoad] public static class SilverCorrectionsPlayTest {
+ const string Q="Logs/SilverCorrecciones_20261116/";static string mode;static bool active,prepared;static float start=-1;static double next,began;static Keyboard keys;
+ static SilverCorrectionsPlayTest(){EditorApplication.update+=Tick;Application.logMessageReceived+=(m,s,t)=>{if(active&&(t==LogType.Error||t==LogType.Exception))File.AppendAllText(Q+mode+"_errors.txt",m+"\n"+s+"\n");};}
+ static void Tick(){try{
+  if(File.Exists(Q+"play.request")&&!EditorApplication.isCompiling&&!EditorApplication.isUpdating){mode=File.ReadAllText(Q+"play.request").Trim();File.Delete(Q+"play.request");active=true;prepared=false;start=-1;next=0;began=EditorApplication.timeSinceStartup;File.WriteAllText(Q+mode+"_samples.jsonl","");File.WriteAllText(Q+mode+"_errors.txt","");File.WriteAllText(Q+mode+"_events.txt","Native keyboard Q/E and A/D route isolation test; boss AI and parked car colliders disabled only in Play after intro. Native road, native movement and quickstep retained. No transform or velocity assignments by probe.\n");EditorApplication.isPlaying=true;}
+  if(!active||!EditorApplication.isPlaying)return;var b=UnityEngine.Object.FindAnyObjectByType<SilverChaseBattle>();var p=SilverChaseBattle.GameplayPlayer();if(!b||!p)return;var s=b.presentation.sequence3D;
+  if(!s.IsRunning&&s.Completed>0&&start<0){start=Time.time;b.enabled=false;keys=InputSystem.AddDevice<Keyboard>("SilverLaneProbe");p.Input.PlayerInput.actions.devices=new InputDevice[]{keys};foreach(var car in UnityEngine.Object.FindObjectsByType<SilverBoostBreakable>(FindObjectsSortMode.None))foreach(var c in car.GetComponentsInChildren<Collider>())c.enabled=false;p.Flags.AddFlag(FlagType.Invincible);prepared=true;}
+  float t=start<0?-1:Time.time-start;
+  if(prepared){var list=new System.Collections.Generic.List<Key>();if(mode=="boost")list.Add(Key.LeftShift);if(mode!="straight"&&t>1&&t<1.07f)list.Add(Key.Q);if(mode!="straight"&&t>2.5f&&t<2.57f)list.Add(Key.E);if(mode!="straight"&&t>4&&t<4.5f)list.Add(Key.D);if(mode!="straight"&&t>5&&t<5.5f)list.Add(Key.A);InputSystem.QueueStateEvent(keys,new KeyboardState(list.ToArray()));}
+  if(EditorApplication.timeSinceStartup>=next){next=EditorApplication.timeSinceStartup+.05;var run=b.chaseRun;File.AppendAllText(Q+mode+"_samples.jsonl",Newtonsoft.Json.JsonConvert.SerializeObject(new{time=Time.time,t,intro=s.IsRunning,x=p.transform.position.x,y=p.transform.position.y,z=p.transform.position.z,speed=p.Rigidbody.linearVelocity.magnitude,state=p.StateMachine.CurrentState.GetType().Name,lane=run.LaneOffset,actual=run.ActualLane,width=run.SafeWidth,dead=p.Life.IsDead,air=p.Kinematics.InAir})+"\n");}
+  if(t>8||p.Life.IsDead||EditorApplication.timeSinceStartup-began>55){ScreenCapture.CaptureScreenshot(Q+mode+"_end.png");File.AppendAllText(Q+mode+"_events.txt",$"End t={t}; position={p.transform.position}; dead={p.Life.IsDead}; native={p.StateMachine.CurrentState.GetType().Name}\n");if(keys!=null){InputSystem.RemoveDevice(keys);p.Input.PlayerInput.actions.devices=null;keys=null;}active=false;EditorApplication.isPlaying=false;}
+ }catch(Exception e){File.AppendAllText(Q+mode+"_errors.txt",e+"\n");active=false;EditorApplication.isPlaying=false;}}
+}
+
+
+

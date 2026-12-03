@@ -1,0 +1,246 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f0bea9894bfd98448a51561680b0ac7c, type: 3}
+  m_Name: WyvernArenaConfig
+  m_EditorClassIdentifier: Assembly-CSharp::SonicXInfinite.Wyvern.WyvernBattleConfig
+  arenaHalfSize: 2000
+  minAltitude: 8
+  maxAltitude: 1500
+  boundarySoftness: 140
+  InfiniteBoost: 1
+  SuperSonicInvulnerable: 1
+  InfiniteRings: 0
+  endBattleAtZeroRings: 0
+  bossCruiseAltitude: 320
+  bossMinAltitude: 70
+  bossMaxAltitude: 1300
+  bossCruiseRadius: 600
+  bossTurnSpeed: 0.65
+  flightSpeed: 90
+  boostSpeed: 240
+  acceleration: 180
+  deceleration: 120
+  initialRings: 300
+  ringDrainPerSecond: 0.05
+  bossHealth: 6500
+  phase2Threshold: 0.5
+  finalThreshold: 0.1
+  bossSpeed: 80
+  missileSpeed: 155
+  returnedMissileSpeed: 320
+  energyShotSpeed: 320
+  missileTurnDegrees: 105
+  missileInterval: 5
+  parrySeconds: 0.42
+  perfectSeconds: 0.1
+  missileRingPenalty: 0
+  bodyRingPenalty: 0
+  returnedMissileDamage: 220
+  superSonic2DamageMultiplier: 1.35
+  cyberSonicDamageMultiplier: 1.7
+  skills:
+  - skill: 0
+    title: Homing Attack
+    animation: homing_remove
+    audioCue: homing
+    damage: 75
+    range: 9
+    windup: 0.18
+    window: 0.45
+    recovery: 0.25
+    cooldown: 1.7
+    hits: 1
+    projectile: 0
+    rush: 1
+    color: {r: 1, g: 0.7, b: 0.1, a: 1}
+  - skill: 1
+    title: "Combo b\xE1sico"
+    animation: combo_punch01
+    audioCue: rapidCombo
+    damage: 35
+    range: 9
+    windup: 0.1
+    window: 0.18
+    recovery: 0.1
+    cooldown: 0.34
+    hits: 1
+    projectile: 0
+    rush: 0
+    color: {r: 1, g: 0.7, b: 0.1, a: 1}
+  - skill: 2
+    title: Sonic Boom
+    animation: sonic_boom01
+    audioCue: energyThrow
+    damage: 75
+    range: 9
+    windup: 0.18
+    window: 0.45
+    recovery: 0.25
+    cooldown: 1.7
+    hits: 1
+    projectile: 1
+    rush: 0
+    color: {r: 1, g: 0.7, b: 0.1, a: 1}
+  - skill: 3
+    title: Homing Shot
+    animation: combo_homingshot01
+    audioCue: energyThrow
+    damage: 75
+    range: 9
+    windup: 0.18
+    window: 0.45
+    recovery: 0.25
+    cooldown: 1.7
+    hits: 3
+    projectile: 1
+    rush: 0
+    color: {r: 1, g: 0.7, b: 0.1, a: 1}
+  - skill: 4
+    title: Cyclone Kick
+    animation: combo_tornado
+    audioCue: cyclone
+    damage: 75
+    range: 9
+    windup: 0.18
+    window: 0.45
+    recovery: 0.25
+    cooldown: 1.7
+    hits: 1
+    projectile: 0
+    rush: 1
+    color: {r: 1, g: 0.7, b: 0.1, a: 1}
+  - skill: 5
+    title: Cross Slash
+    animation: combo_crossslash01
+    audioCue: energyThrow
+    damage: 75
+    range: 9
+    windup: 0.18
+    window: 0.45
+    recovery: 0.25
+    cooldown: 1.7
+    hits: 4
+    projectile: 1
+    rush: 0
+    color: {r: 1, g: 0.7, b: 0.1, a: 1}
+  - skill: 6
+    title: Loop Kick
+    animation: combo_dropkick
+    audioCue: kickImpact
+    damage: 75
+    range: 9
+    windup: 0.18
+    window: 0.45
+    recovery: 0.25
+    cooldown: 1.7
+    hits: 1
+    projectile: 0
+    rush: 1
+    color: {r: 1, g: 0.7, b: 0.1, a: 1}
+  - skill: 7
+    title: Spin Slash
+    animation: combo_accel_kick01
+    audioCue: cyclone
+    damage: 75
+    range: 9
+    windup: 0.18
+    window: 0.45
+    recovery: 0.25
+    cooldown: 1.7
+    hits: 1
+    projectile: 0
+    rush: 0
+    color: {r: 1, g: 0.7, b: 0.1, a: 1}
+  - skill: 8
+    title: Wild Rush
+    animation: combo_pursuit_loop
+    audioCue: rapidCombo
+    damage: 75
+    range: 9
+    windup: 0.18
+    window: 0.45
+    recovery: 0.25
+    cooldown: 1.7
+    hits: 1
+    projectile: 0
+    rush: 1
+    color: {r: 1, g: 0.7, b: 0.1, a: 1}
+  - skill: 9
+    title: Stomp
+    animation: combo_stomp_finish
+    audioCue: stompLand
+    damage: 75
+    range: 9
+    windup: 0.18
+    window: 0.45
+    recovery: 0.25
+    cooldown: 1.7
+    hits: 1
+    projectile: 0
+    rush: 1
+    color: {r: 1, g: 0.7, b: 0.1, a: 1}
+  - skill: 10
+    title: Grand Slam
+    animation: skill_combo_finish_riderkick01
+    audioCue: kickImpact
+    damage: 75
+    range: 9
+    windup: 0.18
+    window: 0.45
+    recovery: 0.25
+    cooldown: 1.7
+    hits: 1
+    projectile: 0
+    rush: 1
+    color: {r: 1, g: 0.7, b: 0.1, a: 1}
+  - skill: 11
+    title: Phantom Rush
+    animation: combo_accel_punch01
+    audioCue: rapidCombo
+    damage: 75
+    range: 9
+    windup: 0.18
+    window: 0.45
+    recovery: 0.25
+    cooldown: 1.7
+    hits: 4
+    projectile: 0
+    rush: 0
+    color: {r: 1, g: 0.7, b: 0.1, a: 1}
+  - skill: 12
+    title: Quick Cyloop
+    animation: combo_cyloop01_attack
+    audioCue: cyloop
+    damage: 300
+    range: 9
+    windup: 0.3
+    window: 1.5
+    recovery: 0.25
+    cooldown: 8
+    hits: 1
+    projectile: 0
+    rush: 0
+    color: {r: 1, g: 0.7, b: 0.1, a: 1}
+  - skill: 13
+    title: Recovery Smash
+    animation: skill_combo_pursuit_finish01_u
+    audioCue: kickImpact
+    damage: 75
+    range: 9
+    windup: 0.18
+    window: 0.45
+    recovery: 0.25
+    cooldown: 1.7
+    hits: 1
+    projectile: 0
+    rush: 1
+    color: {r: 1, g: 0.7, b: 0.1, a: 1}

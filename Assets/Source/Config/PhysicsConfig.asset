@@ -1,0 +1,172 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b1f37b37c23e94746a87aa4ac3191046, type: 3}
+  m_Name: PhysicsConfig
+  m_EditorClassIdentifier: 
+  castDistance: 1.1
+  castDistanceCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 1.6918988
+      outSlope: 1.6918988
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0.05968818
+    - serializedVersion: 3
+      time: 1
+      value: 1.8
+      inSlope: 0.03298995
+      outSlope: 0.03298995
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.22158724
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  castLayer:
+    serializedVersion: 2
+    m_Bits: 100353
+  topSpeed: 50
+  maxSpeed: 80
+  minParaloopSpeed: 40
+  minVerticalSpeed: 30
+  maxVerticalSpeed: 25
+  airControl: 0.175
+  landingSpeed: 14
+  accelerationRate: 14
+  accelerationCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1.1499939
+      inSlope: -0.0050631724
+      outSlope: -0.0050631724
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0.6220898
+    - serializedVersion: 3
+      time: 0.45
+      value: 0.9999973
+      inSlope: -0.014836006
+      outSlope: -2.698721
+      tangentMode: 1
+      weightedMode: 0
+      inWeight: 0.38315538
+      outWeight: 0.09630106
+    - serializedVersion: 3
+      time: 1
+      value: 0.4000293
+      inSlope: -0.030871397
+      outSlope: -0.030871397
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.15403831
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  minDecelerationRate: 16
+  maxDecelerationRate: 26
+  airDecelerationRate: 28
+  minSkiddingRate: 38
+  maxSkiddingRate: 55
+  skiddingThreshold: -0.7
+  turnSpeed: 9
+  turnCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1.0000122
+      inSlope: -1.8639767
+      outSlope: -1.8639767
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0.035330262
+    - serializedVersion: 3
+      time: 1
+      value: 0.10001221
+      inSlope: 0.02784944
+      outSlope: 0.02784944
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.09112364
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  turnSmoothing: 7
+  jumpFirstSpeed: 6
+  jumpHoldSpeed: 80
+  jumpMinTime: 0.1
+  jumpMaxTime: 0.2
+  jumpMaxShortTime: 0.127
+  jumpDrag: 0.6
+  jumpCollisionHeight: 1
+  jumpCollisionCenter: -0.5
+  jumpCollisionRadius: 0.3
+  slopeDeslopeForce: 4
+  slopeDeslopeAngle: 70
+  slopeMinForceSpeed: 10
+  slopeInactiveDuration: 0.1
+  slopeUphillForce: 17
+  slopeDownhillForce: 19
+  slopeMinAngle: 10
+  slopeMinSpeed: 6
+  railMask:
+    serializedVersion: 2
+    m_Bits: 32768
+  railSearchDistance: 10
+  railSwitchCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.29999998
+      value: -0.000029444695
+      inSlope: -0.00009814899
+      outSlope: 1.4286134
+      tangentMode: 69
+      weightedMode: 0
+      inWeight: 0.15899004
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 1.4286134
+      outSlope: 1.2533205
+      tangentMode: 69
+      weightedMode: 0
+      inWeight: 0.17099163
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  wallJumpForce: 15
+  wallJumpHeightForce: 15
+  wallSphereDetectionRadius: 0.25
